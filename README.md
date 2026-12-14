@@ -8,10 +8,3 @@ Short redirect links to the PLAY Guest Payment form.
 - `/links/` - all links in one page
 
 Redirect pages only. The form itself stays on Google Apps Script.
-
-
-
-
-
-
-
