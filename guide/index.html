@@ -5,23 +5,306 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#F0E9DC">
-<title>PLAY Guest Payment</title>
-<meta http-equiv="refresh" content="0; url=https://cursor.com/canvas/store-58c98106-5402-4ba0-9154-fb74f2fe7377/dae923a7-87af-4c66-b3b3-2a611251a472">
-<link rel="canonical" href="https://cursor.com/canvas/store-58c98106-5402-4ba0-9154-fb74f2fe7377/dae923a7-87af-4c66-b3b3-2a611251a472">
-<script>location.replace("https://cursor.com/canvas/store-58c98106-5402-4ba0-9154-fb74f2fe7377/dae923a7-87af-4c66-b3b3-2a611251a472");</script>
-<style>:root{--bg:#F0E9DC;--fg:#6B5240}*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--fg);font-family:"Helvetica Neue",Arial,sans-serif}
-body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px 20px}.c{max-width:460px;width:100%;text-align:center}
-.logo{font-weight:200;font-size:44px;letter-spacing:.45em;margin:0 0 6px;padding-left:.45em}
-h1{font-size:20px;letter-spacing:.12em;font-weight:400;margin:18px 0 8px}p{font-size:15px;margin:0 0 22px;opacity:.85}
-a.btn{display:block;padding:18px 14px;margin:12px 0;font-size:17px;border:1px solid var(--fg);color:var(--bg);background:var(--fg);text-decoration:none;border-radius:6px}
-a.btn.alt{background:transparent;color:var(--fg)}</style>
+<title>Guest Payment Form: Easy Guide</title>
+<style>
+:root{--bg:#F0E9DC;--fg:#6B5240;--card:#FBF7EF;--line:#D9CDBA;--navy:#1F3864;--ok:#1E7A3A;--bad:#B3261E;--warn:#8A5A00}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+header{text-align:center;margin-bottom:18px}
+.logo{font-weight:200;font-size:44px;letter-spacing:.45em;margin:0 0 6px;padding-left:.45em;color:var(--fg)}
+h1{font-size:21px;letter-spacing:.06em;font-weight:400;margin:12px 0 4px;color:var(--navy)}
+.meta{font-size:14px;margin:0;opacity:.85}
+.nologin{display:inline-block;margin:14px 0 0;padding:6px 14px;border-radius:999px;background:#E3EEDF;color:#245C2E;font-size:14px;font-weight:600}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 16px;margin:16px 0}
+section.card>h2{font-size:20px;margin:0 0 10px;color:var(--navy);font-weight:600;line-height:1.3}
+section.sub{margin:18px 0 0;padding-top:14px;border-top:1px dashed var(--line)}
+section.sub>h3{font-size:17px;margin:0 0 8px;color:var(--navy);font-weight:600}
+p{margin:0 0 10px}
+.btns{display:grid;grid-template-columns:1fr;gap:12px;margin:12px 0}
+a.btn{display:block;padding:16px 14px;font-size:17px;text-align:center;border:1px solid var(--navy);color:#fff;background:var(--navy);text-decoration:none;border-radius:8px;font-weight:600}
+a.btn.alt{background:#fff;color:var(--navy)}
+a.btn:focus-visible{outline:3px solid #C9BBA6;outline-offset:2px}
+.note{font-size:15px}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:8px 0 12px}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 12px 42px;min-height:34px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-weight:600;display:flex;align-items:center;justify-content:center;font-size:15px}
+ol.steps .t{font-weight:600;display:block}
+ol.steps .d{display:block;opacity:.9}
+ul{margin:8px 0 12px;padding-left:22px}
+ul li{margin:0 0 6px}
+ul.never{list-style:none;padding-left:0}
+ul.never li{position:relative;padding-left:28px}
+ul.never li::before{content:"\2715";position:absolute;left:4px;top:0;color:var(--bad);font-weight:700}
+.callout{border-radius:8px;padding:10px 14px;margin:8px 0 12px;border-left:5px solid}
+.callout.warn{background:#FBF0D9;border-color:#D9A441}
+.callout.info{background:#E6ECF5;border-color:#6C86B5}
+.callout b{display:block;margin-bottom:2px}
+figure{margin:12px auto;text-align:center;max-width:340px}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+figcaption{font-size:14px;margin-top:6px;opacity:.9}
+.pair{display:grid;grid-template-columns:1fr;gap:8px}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:15px;background:#fff;border-radius:8px;overflow:hidden}
+th,td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top;overflow-wrap:break-word}
+th{background:#EFE6D6;color:var(--navy);font-weight:600}
+.tag{display:inline-block;padding:1px 8px;border-radius:999px;font-weight:600;font-size:14px;white-space:nowrap}
+.tag.ok{background:#E3EEDF;color:var(--ok)}
+.tag.bad{background:#F8E1DF;color:var(--bad)}
+.tag.warn{background:#FBF0D9;color:var(--warn)}
+.soon{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.04em;padding:1px 8px;border-radius:999px;background:#E6ECF5;color:#2F4A7A;vertical-align:middle;white-space:nowrap}
+pre{background:#EFE6D6;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;white-space:pre-wrap;margin:8px 0 12px;font-family:Menlo,Consolas,monospace}
+nav.toc{margin:14px 0 0;font-size:14px;text-align:center}
+nav.toc a{color:var(--fg);display:inline-block;margin:3px 4px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;background:var(--card)}
+footer{text-align:center;font-size:13px;opacity:.8;margin-top:24px}
+@media (min-width:640px){
+  .wrap{padding:36px 24px 56px}
+  section.card{padding:22px 24px}
+  .btns{grid-template-columns:1fr 1fr}
+  .pair{grid-template-columns:1fr 1fr;gap:16px}
+  figure{max-width:360px}
+}
+@media (max-width:639px){
+  table.msg,table.msg tbody,table.msg tr,table.msg td{display:block}
+  table.msg{background:transparent;border:0}
+  table.msg thead{display:none}
+  table.msg tr{background:#fff;border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:8px 10px}
+  table.msg td{border:0;padding:2px 0}
+  table.msg td:first-child{font-weight:600;color:var(--navy)}
+  table.msg td:nth-child(2)::before{content:"Means: ";font-weight:600}
+  table.msg td:nth-child(3)::before{content:"Do this: ";font-weight:600}
+  .tag{white-space:normal}
+}
+</style>
 </head>
 <body>
-<div class="c">
-<div class="logo">PLAY</div>
-<h1>PLAY Guest Payment</h1>
-<p>Opening the Staff Guide&hellip; Please sign in with your Google account if asked.</p>
-<a class="btn" href="https://cursor.com/canvas/store-58c98106-5402-4ba0-9154-fb74f2fe7377/dae923a7-87af-4c66-b3b3-2a611251a472">Tap here if not redirected</a>
+<div class="wrap">
+<header>
+  <div class="logo">PLAY</div>
+  <h1>Guest Payment Form: Easy Guide</h1>
+  <p class="meta">Play Management Sdn Bhd · for all staff</p>
+  <p class="nologin">This guide needs no login.</p>
+  <nav class="toc" aria-label="Contents">
+    <a href="#what">What is this form?</a>
+    <a href="#new">New booking</a>
+    <a href="#another">Another payment</a>
+    <a href="#refund">Refund details</a>
+    <a href="#fix">Fix a mistake</a>
+    <a href="#delete">Delete a double payment</a>
+    <a href="#wontopen">Form won't open</a>
+    <a href="#messages">Messages</a>
+    <a href="#cancel">Cancelled or changed</a>
+    <a href="#status">Status words</a>
+    <a href="#never">Never do</a>
+    <a href="#help">Need help?</a>
+  </nav>
+</header>
+
+<section class="card" id="what">
+  <h2>What is this form?</h2>
+  <p>This is where you tell the office that a guest paid. Fill it in, press Save, done.</p>
+  <div class="btns">
+    <a class="btn" href="https://play-reservation-play.github.io/play-payment/">Open the form</a>
+    <a class="btn alt" href="https://play-reservation-play.github.io/play-payment/clm/">Open CLM form (Lavender Mansion)</a>
+  </div>
+  <p>Lavender Mansion staff use the CLM form. Everyone else uses the first button.</p>
+  <p class="note">Bookmark this link. You still need to sign in with Google to open the form.</p>
+  <figure><img src="img/c-open.png" alt="The form when it opens, with New booking, Find booking and Booking sections" loading="lazy" width="780" height="1456"><figcaption>This is what the form looks like when it opens.</figcaption></figure>
+</section>
+
+<section class="card" id="new">
+  <h2>I want to key in a new booking</h2>
+  <ol class="steps">
+    <li><span class="t">Tap New booking.</span><span class="d">The form opens here already.</span></li>
+    <li><span class="t">Choose the Property, then the Unit No.</span></li>
+    <li><span class="t">Type the Booking ID.</span><span class="d">Letters and numbers only. No spaces.</span></li>
+    <li><span class="t">Pick the Check in date and the Nights.</span><span class="d">The check out date fills in by itself.</span></li>
+    <li><span class="t">Pick your name under Person in charge.</span><span class="d">That is the PIC.</span></li>
+    <li><span class="t">Type the guest's Account holder name.</span></li>
+    <li><span class="t">Choose the bank the money went into.</span></li>
+    <li><span class="t">Add the receipt.</span><span class="d">Tap Choose Files, or paste a screenshot in the dashed box.</span></li>
+    <li><span class="t">Type the amount the guest paid.</span><span class="d">Put it in Room Rate, Deposit or Other amount.</span></li>
+    <li><span class="t">Tap Save.</span><span class="d">A green “Saved” message means it worked.</span></li>
+  </ol>
+  <div class="pair">
+    <figure><img src="img/c-booking.png" alt="Booking section filled in, with a green ID available under the Booking ID" loading="lazy" width="780" height="1290"><figcaption>Green “ID available” means the Booking ID is good.</figcaption></figure>
+    <figure><img src="img/c-payment.png" alt="Payment 1 filled in with a receipt and a green tallies line, Save button dark" loading="lazy" width="780" height="1640"><figcaption>When everything is filled, Save turns dark. Tap it.</figcaption></figure>
+  </div>
+
+  <section class="sub">
+    <h3>Booking ID: good or bad?</h3>
+    <table>
+      <thead><tr><th>Booking ID</th><th>OK?</th></tr></thead>
+      <tbody>
+        <tr><td>OB12345</td><td><span class="tag ok">Good</span></td></tr>
+        <tr><td>OB12345-1</td><td><span class="tag bad">Bad: no -1</span></td></tr>
+        <tr><td>John Tan</td><td><span class="tag bad">Bad: no guest name</span></td></tr>
+        <tr><td>OB 12345</td><td><span class="tag bad">Bad: no spaces</span></td></tr>
+      </tbody>
+    </table>
+    <figure><img src="img/c-badid.png" alt="Booking ID box with OB12345-1 and a red warning under it" loading="lazy" width="780" height="880"><figcaption>A bad ID turns red and Save stays grey.</figcaption></figure>
+    <p>If it says “Existing ID”, the booking is already in. Use Find instead (next task).</p>
+  </section>
+
+  <section class="sub">
+    <h3>Good to know</h3>
+    <ul>
+      <li>The price already has the 8% tax (SST) inside. Serene: guest pays 1080, which is 1000 + 80 tax. Just type what the guest paid.</li>
+      <li>Golden Hills, Palas, Nova and Emerald Avenue have no tax. Still just type what the guest paid.</li>
+      <li>Save stays grey until every box with a red star is filled. The red list under Save tells you what is missing.</li>
+      <li>CLM form only: pick the Payment method too. A receipt is needed only for CDM and INSTANT TRANSFER.</li>
+    </ul>
+  </section>
+</section>
+
+<section class="card" id="another">
+  <h2>I want to add another payment</h2>
+  <p>The guest paid again for a booking that is already in? Do not make a new booking.</p>
+  <ol class="steps">
+    <li><span class="t">Type the Booking ID in Find booking.</span></li>
+    <li><span class="t">Tap Find.</span><span class="d">You see “Booking found.” and the booking card.</span></li>
+    <li><span class="t">Tap Add payment.</span></li>
+    <li><span class="t">Fill in the payment like before.</span><span class="d">Pick your own name.</span></li>
+    <li><span class="t">Tap Save.</span></li>
+  </ol>
+  <figure><img src="img/c-found.png" alt="Booking card for test booking OB12345 with Add payment, Add refund and Record refund buttons" loading="lazy" width="780" height="1420"><figcaption>The booking card. Add payment is the dark button.</figcaption></figure>
+  <p>One booking can have many payments. Each payment keeps the name of the person who keyed it.</p>
+</section>
+
+<section class="card" id="refund">
+  <h2>I want to fill refund details after check-out</h2>
+  <div class="callout warn"><b>Only after check-out</b>Refund boxes stay grey until the check-out date. They open early only if the booking is Cancel or Amendment.</div>
+  <ol class="steps">
+    <li><span class="t">Find the booking and tap Record refund.</span><span class="d">Or scroll to Deposit refund details.</span></li>
+    <li><span class="t">Type who gets the money back.</span><span class="d">Refund to (beneficiary name). It is needed.</span></li>
+    <li><span class="t">Choose the bank and type the account no.</span></li>
+    <li><span class="t">Maybank? Also type the ID no.</span></li>
+    <li><span class="t">Check the refund amount.</span></li>
+    <li><span class="t">Took money off? Type the deduction and pick a reason.</span></li>
+    <li><span class="t">Look for the green Tally.</span><span class="d">Refund + deduction must equal the deposit.</span></li>
+    <li><span class="t">Tap Save, or Save changes.</span></li>
+  </ol>
+  <figure><img src="img/c-refund.png" alt="Deposit refund details with Beneficiary 1 and a green Tally" loading="lazy" width="780" height="1360"><figcaption>Green Tally means the numbers add up.</figcaption></figure>
+  <ul>
+    <li>Two people get money back? Tap + Add another beneficiary.</li>
+    <li>Not ready yet? You can save the payment and fill refund details later.</li>
+    <li>Some banks add “Instant Transfer” to the refund remark by themselves. That is normal.</li>
+    <li>Add refund: for extra money back, like compensation. Always type a reason.</li>
+    <li>Refund rejected? Tap Resubmit refund. It makes a new refund line.</li>
+    <li>Never mark a refund DONE or REJECTED. Admin does that.</li>
+  </ul>
+</section>
+
+<section class="card" id="fix">
+  <h2>I want to fix a mistake</h2>
+  <ol class="steps">
+    <li><span class="t">Find the booking.</span></li>
+    <li><span class="t">Tap Edit on that payment.</span><span class="d">It is in the Payments received table.</span></li>
+    <li><span class="t">Change what is wrong.</span></li>
+    <li><span class="t">Tap Save changes.</span></li>
+  </ol>
+  <figure><img src="img/c-editpay.png" alt="Edit payment panel with the payment details filled in" loading="lazy" width="780" height="1500"><figcaption>Edit payment. The Booking ID cannot be changed here.</figcaption></figure>
+  <p>Wrong receipt? Tap Remove, then add the right one. Save changes stays grey until you change something.</p>
+</section>
+
+<section class="card" id="delete">
+  <h2>I want to delete a double payment <span class="soon">(Coming soon)</span></h2>
+  <div class="callout info"><b>Coming soon</b>This button is not on the live form yet. For now, tell admin if a payment was keyed twice.</div>
+  <ol class="steps">
+    <li><span class="t">Find the booking.</span></li>
+    <li><span class="t">Tap the red dustbin next to Edit.</span></li>
+    <li><span class="t">Check it is the right payment.</span></li>
+    <li><span class="t">Pick your name under Deleted by.</span></li>
+    <li><span class="t">Tap Delete.</span></li>
+  </ol>
+  <div class="pair">
+    <figure><img src="img/trash-button.png" alt="A payment row with Edit and a red dustbin button" loading="lazy" width="390" height="900"><figcaption>The dustbin is next to Edit.</figcaption></figure>
+    <figure><img src="img/delete-popup.png" alt="Delete payment popup with Deleted by dropdown" loading="lazy" width="390" height="900"><figcaption>Pick Deleted by first. Then Delete turns on.</figcaption></figure>
+  </div>
+  <p>It will say “Cannot delete” if the refund is locked, already paid (DONE), or this is the only payment and refund details are filled. Ask admin then.</p>
+</section>
+
+<section class="card" id="wontopen">
+  <h2>The form won't open</h2>
+  <ol class="steps">
+    <li><span class="t">Seeing “Sorry, unable to open the file at present”?</span><span class="d">Google is mixing up your accounts.</span></li>
+    <li><span class="t">Open the link in an Incognito window.</span><span class="d">Sign in to one Google account only.</span></li>
+    <li><span class="t">Or sign out of your other Google accounts.</span></li>
+    <li><span class="t">Or add this to the end of the link.</span></li>
+  </ol>
+  <pre>Main form: add ?authuser=0
+CLM form: add &amp;authuser=0</pre>
+  <p>Stuck on “Loading… please wait”? Tap Refresh at the top left. Still stuck? Ask Jason.</p>
+</section>
+
+<section class="card" id="messages">
+  <h2>When you see this message, do this</h2>
+  <table class="msg">
+    <thead><tr><th>Message</th><th>What it means</th><th>What to do</th></tr></thead>
+    <tbody>
+      <tr><td>Save is grey, red list below</td><td>Something is missing</td><td>Read the list. Fill it in.</td></tr>
+      <tr><td>ID available</td><td>Booking ID is good</td><td>Carry on.</td></tr>
+      <tr><td>Invalid ID</td><td>Spaces, or not a real ID</td><td>Fix the Booking ID.</td></tr>
+      <tr><td>Booking ID only, no guest name or -1…</td><td>ID has a name or -1</td><td>Type the ID only.</td></tr>
+      <tr><td>Existing ID</td><td>Booking is already in</td><td>Find it, tap Add payment.</td></tr>
+      <tr><td>Amount not tally… Still proceed?</td><td>Receipt amount is not what you typed</td><td>Tap Check again. Fix it. Only tap Still proceed if you are sure.</td></tr>
+      <tr><td>Receipt duplicated… Still proceed? <span class="soon">(Coming soon)</span></td><td>This receipt was used before</td><td>Tap Check again. Do not save it twice.</td></tr>
+      <tr><td>Please check (Go back / Save anyway)</td><td>Bank ref no. used before</td><td>Check. Tap Go back if it is a repeat.</td></tr>
+      <tr><td>Not tally: RM … short / over</td><td>Refund + deduction is not the deposit</td><td>Fix the amounts until Tally is green.</td></tr>
+      <tr><td>ID no is required for Maybank.</td><td>Maybank needs an ID number</td><td>Type the ID no.</td></tr>
+      <tr><td>Refund details open from check-out…</td><td>Too early for refund details</td><td>Wait for check-out, or save without them.</td></tr>
+      <tr><td>Saved: …</td><td>It worked</td><td>Done.</td></tr>
+    </tbody>
+  </table>
+  <figure><img src="img/amount-popup.png" alt="Amount not tally popup with Check again and Still proceed buttons" loading="lazy" width="430" height="900"><figcaption>Amount not tally popup.</figcaption></figure>
+  <div class="pair">
+    <figure><img src="img/dup-alert.png" alt="Red line saying the receipt looks like a duplicate" loading="lazy" width="390" height="900"><figcaption>Coming soon: red duplicate line.</figcaption></figure>
+    <figure><img src="img/dup-popup.png" alt="Receipt duplicated popup with Check again and Still proceed" loading="lazy" width="390" height="900"><figcaption>Coming soon: Receipt duplicated popup.</figcaption></figure>
+  </div>
+</section>
+
+<section class="card" id="cancel">
+  <h2>Booking cancelled or changed?</h2>
+  <ol class="steps">
+    <li><span class="t">Find the booking.</span></li>
+    <li><span class="t">Choose Cancel or Amendment.</span><span class="d">In Booking Cancel / Booking Amendment.</span></li>
+    <li><span class="t">Tap Update.</span></li>
+  </ol>
+  <p>Refund details open straight away. Cancel also takes the booking out of Offline Sales. Amendment does not.</p>
+</section>
+
+<section class="card" id="status">
+  <h2>What the status words mean</h2>
+  <table>
+    <thead><tr><th>Status</th><th>What it means for you</th></tr></thead>
+    <tbody>
+      <tr><td><span class="tag warn">PENDING</span></td><td>Guest not checked out yet. Wait.</td></tr>
+      <tr><td><span class="tag warn">PLEASE COLLECT DETAILS</span></td><td>Ask the guest for bank details now. You have 3 working days.</td></tr>
+      <tr><td><span class="tag bad">DUE OUT</span></td><td>Late. Chase the guest now.</td></tr>
+      <tr><td><span class="tag ok">READY</span></td><td>Admin side. Nothing for you.</td></tr>
+      <tr><td><span class="tag ok">REFUNDED</span></td><td>Admin side. Nothing for you.</td></tr>
+    </tbody>
+  </table>
+  <p>You may also see: NOT CHECKED OUT (guest not out yet), PARTLY REFUNDED (some people paid back), REFUNDED WITH DEDUCTION (money was taken off).</p>
+</section>
+
+<section class="card" id="never">
+  <h2>Never do</h2>
+  <ul class="never">
+    <li>Never put a guest name, space or -1 in the Booking ID.</li>
+    <li>Never key the same payment twice.</li>
+    <li>Never close the page while it says Saving.</li>
+    <li>Never mark a refund DONE or REJECTED.</li>
+    <li>Never delete a payment unless it is a real double.</li>
+  </ul>
+</section>
+
+<section class="card" id="help">
+  <h2>Need help?</h2>
+  <p>Ask Jason.</p>
+</section>
+
+<footer>Made by Grok Bot on Dec 14, 2026. Screenshots use test data, not real guests.</footer>
 </div>
 </body>
 </html>
