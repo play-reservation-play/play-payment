@@ -123,7 +123,7 @@ footer{text-align:center;font-size:13px;opacity:.8;margin-top:24px}
     <li><span class="t">Type the guest's Account holder name.</span></li>
     <li><span class="t">Choose the bank the money went into.</span></li>
     <li><span class="t">Add the receipt.</span><span class="d">Tap Choose Files, or paste a screenshot in the dashed box.</span></li>
-    <li><span class="t">Type the amount the guest paid.</span><span class="d">Put it in Room Rate, Deposit or Other amount.</span></li>
+    <li><span class="t">Type the amount the guest paid.</span><span class="d">Put it in Room Rate, Deposit or Sustainability tax.</span></li>
     <li><span class="t">Tap Save.</span><span class="d">A green “Saved” message means it worked.</span></li>
   </ol>
   <div class="pair">
@@ -178,7 +178,7 @@ footer{text-align:center;font-size:13px;opacity:.8;margin-top:24px}
     <li><span class="t">Find the booking and tap Record refund.</span><span class="d">Or scroll to Deposit refund details.</span></li>
     <li><span class="t">Type who gets the money back.</span><span class="d">Refund to (beneficiary name). It is needed.</span></li>
     <li><span class="t">Choose the bank and type the account no.</span></li>
-    <li><span class="t">Maybank? Also type the ID no.</span></li>
+    <li><span class="t">Maybank? Also type the ID no (not needed if the refund remark says Instant Transfer).</span></li>
     <li><span class="t">Check the refund amount.</span></li>
     <li><span class="t">Took money off? Type the deduction and pick a reason.</span></li>
     <li><span class="t">Look for the green Tally.</span><span class="d">Refund + deduction must equal the deposit.</span></li>
@@ -208,8 +208,7 @@ footer{text-align:center;font-size:13px;opacity:.8;margin-top:24px}
 </section>
 
 <section class="card" id="delete">
-  <h2>I want to delete a double payment <span class="soon">(Coming soon)</span></h2>
-  <div class="callout info"><b>Coming soon</b>This button is not on the live form yet. For now, tell admin if a payment was keyed twice.</div>
+  <h2>I want to delete a double payment</h2>
   <ol class="steps">
     <li><span class="t">Find the booking.</span></li>
     <li><span class="t">Tap the red dustbin next to Edit.</span></li>
@@ -248,18 +247,18 @@ CLM form: add &amp;authuser=0</pre>
       <tr><td>Booking ID only, no guest name or -1…</td><td>ID has a name or -1</td><td>Type the ID only.</td></tr>
       <tr><td>Existing ID</td><td>Booking is already in</td><td>Find it, tap Add payment.</td></tr>
       <tr><td>Amount not tally… Still proceed?</td><td>Receipt amount is not what you typed</td><td>Tap Check again. Fix it. Only tap Still proceed if you are sure.</td></tr>
-      <tr><td>Receipt duplicated… Still proceed? <span class="soon">(Coming soon)</span></td><td>This receipt was used before</td><td>Tap Check again. Do not save it twice.</td></tr>
+      <tr><td>Receipt duplicated… Still proceed?</td><td>This receipt was used before</td><td>Tap Check again. Do not save it twice.</td></tr>
       <tr><td>Please check (Go back / Save anyway)</td><td>Bank ref no. used before</td><td>Check. Tap Go back if it is a repeat.</td></tr>
       <tr><td>Not tally: RM … short / over</td><td>Refund + deduction is not the deposit</td><td>Fix the amounts until Tally is green.</td></tr>
-      <tr><td>ID no is required for Maybank.</td><td>Maybank needs an ID number</td><td>Type the ID no.</td></tr>
+      <tr><td>ID no is required for Maybank.</td><td>Maybank needs an ID number</td><td>Type the ID no (not needed if the refund remark says Instant Transfer).</td></tr>
       <tr><td>Refund details open from check-out…</td><td>Too early for refund details</td><td>Wait for check-out, or save without them.</td></tr>
       <tr><td>Saved: …</td><td>It worked</td><td>Done.</td></tr>
     </tbody>
   </table>
   <figure><img src="img/amount-popup.png" alt="Amount not tally popup with Check again and Still proceed buttons" loading="lazy" width="430" height="900"><figcaption>Amount not tally popup.</figcaption></figure>
   <div class="pair">
-    <figure><img src="img/dup-alert.png" alt="Red line saying the receipt looks like a duplicate" loading="lazy" width="390" height="900"><figcaption>Coming soon: red duplicate line.</figcaption></figure>
-    <figure><img src="img/dup-popup.png" alt="Receipt duplicated popup with Check again and Still proceed" loading="lazy" width="390" height="900"><figcaption>Coming soon: Receipt duplicated popup.</figcaption></figure>
+    <figure><img src="img/dup-alert.png" alt="Red line saying the receipt looks like a duplicate" loading="lazy" width="390" height="900"><figcaption>Red duplicate line.</figcaption></figure>
+    <figure><img src="img/dup-popup.png" alt="Receipt duplicated popup with Check again and Still proceed" loading="lazy" width="390" height="900"><figcaption>Receipt duplicated popup.</figcaption></figure>
   </div>
 </section>
 
